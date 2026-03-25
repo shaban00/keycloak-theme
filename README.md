@@ -1,0 +1,1 @@
+# Keycloak theme built with keycloakify
